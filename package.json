@@ -1,0 +1,22 @@
+{
+  "name": "lexis-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n interface,api \"vite\" \"node --watch server.js\"",
+    "dev:interface": "vite",
+    "dev:api": "node --watch server.js",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.1.2",
+    "concurrently": "9.2.5",
+    "vite": "8.3.5"
+  }
+}
