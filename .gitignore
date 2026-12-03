@@ -1,3 +1,8 @@
 /.env
+/data
 /dist
 /node_modules
+*.zip
+/.vercel
+/.env*
+!/.env.example

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Lexis — reformulation et correction",
+  "version": "1.0.0",
+  "description": "Reformulez ou corrigez le texte sélectionné, sur n’importe quelle page, avec votre serveur Lexis.",
+  "permissions": ["contextMenus", "storage", "scripting", "activeTab"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Lexis" },
+  "options_page": "options.html",
+  "icons": { "16": "icon-16.png", "48": "icon-48.png", "128": "icon-128.png" }
+}

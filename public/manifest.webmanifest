@@ -1,0 +1,21 @@
+{
+  "name": "Lexis — Atelier du français",
+  "short_name": "Lexis",
+  "description": "Reformulez, corrigez et maîtrisez les registres du français.",
+  "lang": "fr",
+  "start_url": "/#/reformuler",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#1d1f24",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Corriger un texte", "url": "/#/corriger" },
+    { "name": "Conversation", "url": "/#/conversation" }
+  ]
+}

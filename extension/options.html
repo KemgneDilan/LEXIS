@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="ui.css" />
+    <style>body { max-width: 480px; margin: 24px auto; }</style>
+    <title>Options de Lexis</title>
+  </head>
+  <body>
+    <h1>Lexis<span>.</span> — options</h1>
+    <form id="form">
+      <label>Adresse du serveur Lexis
+        <input id="serverUrl" type="url" required placeholder="http://127.0.0.1:3001" />
+      </label>
+      <label>Code d’accès (si LEXIS_ACCESS_TOKEN est défini sur le serveur)
+        <input id="token" type="password" autocomplete="off" />
+      </label>
+      <label>Variante du français
+        <select id="variante"></select>
+      </label>
+      <div class="row"><button type="submit">Enregistrer</button></div>
+      <p id="status" class="hint"></p>
+    </form>
+    <p class="hint">Avec <code>npm run dev</code>, l’API répond sur le port 3001 ; avec <code>npm start</code>, sur le port défini par <code>PORT</code>.</p>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

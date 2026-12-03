@@ -1,0 +1,110 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f7f5f0;
+  --surface: #fff;
+  --ink: #1d1f24;
+  --muted: #7a7c83;
+  --line: #e6e1d7;
+  --accent: #c2364f;
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16171b;
+    --surface: #1f2026;
+    --ink: #ecebe7;
+    --muted: #8f9098;
+    --line: #2f3139;
+    --accent: #e2566f;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: var(--bg);
+}
+
+h1 {
+  margin: 0 0 12px;
+  font: 600 22px/1 Georgia, serif;
+}
+
+h1 span {
+  color: var(--accent);
+}
+
+label {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+textarea,
+input,
+select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  flex: 1;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: var(--line);
+  color: var(--ink);
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+.result {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  font: 15px/1.6 Georgia, serif;
+  white-space: pre-wrap;
+}
+
+.error {
+  color: var(--accent);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 12px;
+}

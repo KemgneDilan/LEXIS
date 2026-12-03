@@ -1,3 +1,5 @@
+import "@fontsource-variable/dm-sans";
+import "@fontsource-variable/playfair-display";
 import React from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
@@ -8,3 +10,11 @@ createRoot(document.getElementById("root")).render(
     <App />
   </React.StrictMode>,
 );
+
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {
+      // L'application fonctionne normalement sans service worker.
+    });
+  });
+}

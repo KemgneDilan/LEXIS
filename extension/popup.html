@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="ui.css" />
+    <style>body { width: 360px; }</style>
+    <title>Lexis</title>
+  </head>
+  <body>
+    <h1>Lexis<span>.</span></h1>
+    <label>Texte
+      <textarea id="text" placeholder="Collez un texte, ou sélectionnez-le sur la page puis clic droit › Lexis"></textarea>
+    </label>
+    <label>Registre
+      <select id="register"></select>
+    </label>
+    <div class="row">
+      <button id="rewrite" type="button">Reformuler</button>
+      <button id="correct" class="secondary" type="button">Corriger</button>
+    </div>
+    <div id="output" hidden>
+      <div id="result" class="result"></div>
+      <div class="row" style="margin-top: 8px">
+        <button id="copy" class="secondary" type="button">Copier</button>
+      </div>
+    </div>
+    <p class="hint"><a href="options.html" target="_blank">Options</a> · Ctrl + Entrée pour reformuler</p>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
